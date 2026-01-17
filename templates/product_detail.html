@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{{ product.name }}</title>
+</head>
+<body>
+
+<h1>{{ product.name }}</h1>
+
+<p>{{ product.description }}</p>
+
+<p>Narxi: {{ product.price }}</p>
+
+<p>
+    Holati:
+    {% if product.is_available %}
+        Sotuvda bor
+    {% else %}
+        Sotuvda yo‘q
+    {% endif %}
+</p>
+
+<br>
+<a href="/category/{{ product.category.id }}/">⬅ Orqaga</a>
+
+</body>
+</html>

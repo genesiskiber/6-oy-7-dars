@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Productlar</title>
+</head>
+<body>
+
+<h1>{{ category.name }} productlari</h1>
+
+<ul>
+    {% for product in products %}
+        <li>
+            <a href="/product/{{ product.id }}/">
+                {{ product.name }}
+            </a>
+            <br>
+            Narxi: {{ product.price }}
+        </li>
+    {% empty %}
+        <li>Bu kategoriyada product yo‘q</li>
+    {% endfor %}
+</ul>
+
+<br>
+<a href="/">⬅ Orqaga</a>
+
+</body>
+</html>
